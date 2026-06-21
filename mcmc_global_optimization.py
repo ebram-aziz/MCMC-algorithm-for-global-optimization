@@ -1,4 +1,4 @@
-
+# Author: Ebram Aziz - HM Munich
 # %%
 import matplotlib.pyplot as plt
 import numpy as np
